@@ -2,7 +2,18 @@
   "buildCommand": "npm run build",
   "outputDirectory": ".",
   "installCommand": "npm install",
+  "redirects": [
+    {
+      "source": "/((?!construction$|robots\\.txt$|sitemap\\.xml$|favicon|\\.well-known/|_vercel/).*)",
+      "destination": "/construction",
+      "permanent": false
+    }
+  ],
   "rewrites": [
+    {
+      "source": "/construction",
+      "destination": "/construction.html"
+    },
     {
       "source": "/trimpro360",
       "destination": "/trimpro360.html"
