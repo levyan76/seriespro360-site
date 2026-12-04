@@ -598,8 +598,8 @@ function ProductPage() {
         React.createElement(Icon, { name: "arrow-left", size: 14 }),
         fr ? "Retour à SeriesPro360" : "Back to SeriesPro360"
       ),
-      React.createElement("a", { href: "#!", onClick: (e) => { e.preventDefault(); setFeedbackOpen(true); }, style: { color: "#E8420A", fontWeight: 600, fontSize: 14, textDecoration: "none" } },
-        "💬 ", fr ? "Donner mon avis" : "Share feedback"
+      React.createElement("a", { href: "#!", onClick: (e) => { e.preventDefault(); setFeedbackOpen(true); }, style: { color: "var(--sp-accent)", fontWeight: 600, fontSize: 14, textDecoration: "none" } },
+        fr ? "Donner mon avis" : "Share feedback"
       ),
       React.createElement("span", null, "© 2026 SeriesPro360")
     ),
@@ -611,14 +611,12 @@ function ProductPage() {
           React.createElement("button", { className: "sp-login-close", onClick: () => setFeedbackOpen(false) }, React.createElement(Icon, { name: "x", size: 16 })),
           fbSent
             ? React.createElement("div", { style: { textAlign: "center", padding: "40px 24px" } },
-                React.createElement("div", { style: { fontSize: 40, marginBottom: 16 } }, "🙏"),
                 React.createElement("h2", { style: { fontSize: 20, fontWeight: 700, color: "#0F1C35", margin: "0 0 8px" } }, fr ? "Merci pour votre retour !" : "Thanks for your feedback!"),
                 React.createElement("p", { style: { color: "#3D4F6E", fontSize: 15 } }, fr ? "Vos commentaires nous aident à améliorer nos outils." : "Your input helps us improve our tools.")
               )
             : React.createElement(React.Fragment, null,
                 React.createElement("div", { className: "sp-pm-header", style: { borderBottom: "1px solid rgba(27,42,74,0.08)" } },
                   React.createElement("div", { className: "sp-pm-header-left" },
-                    React.createElement("div", { style: { fontSize: 24 } }, "💬"),
                     React.createElement("div", null,
                       React.createElement("h2", { className: "sp-pm-name" }, fr ? "Donnez votre avis" : "Share your feedback"),
                       React.createElement("div", { className: "sp-pm-tagline" }, fr ? "3 questions, 2 minutes — ça nous aide vraiment." : "3 questions, 2 minutes — it really helps.")

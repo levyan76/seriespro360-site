@@ -83,10 +83,9 @@ function LogoBracket({ size = 28, color = "currentColor", accent = "var(--sp-acc
 // ─────────────────────────────────────────────────────────────────────────────
 // VARIANT D — "Real" (vrai logo PNG officiel FR)
 // ─────────────────────────────────────────────────────────────────────────────
-function LogoReal({ orientation = "horizontal" }) {
-  const src = orientation === "vertical"
-    ? "/logos/logo-sp360-transp-1.png"
-    : "/logos/logo-sp360-transp-2.png";
+function LogoReal() {
+  // Les anciens fichiers logo-sp360-transp-1/2.png n'existent plus (404) : un seul logo officiel existe.
+  const src = "/logos/SeriesPro360/logo-sp360-transp-original.png";
   return (
     <img
       src={src}
@@ -172,7 +171,7 @@ function ProductMark({ kind, color, size = 40 }) {
 // ─────────────────────────────────────────────────────────────────────────────
 function Icon({ name, size = 16, stroke = "currentColor" }) {
   const props = {
-    width: size, height: size, viewBox: "0 0 24 24", fill: "none",
+    width: size, height: size, viewBox: "0 0 24 24", fill: "none", "aria-hidden": "true",
     stroke, strokeWidth: 1.75, strokeLinecap: "round", strokeLinejoin: "round",
   };
   switch (name) {

@@ -22,10 +22,10 @@ function useReveal(opts) {
 // ──────────────────────────────────────────────────────────────────────────────
 const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "lang": "fr",
-  "accent": "#E8420A",
+  "accent": "#C43607",
   "logoVariant": "real",
   "density": "regular",
-  "heroLogoSize": 500,
+  "heroLogoSize": 420,
   "heroTopPad": 0
 }/*EDITMODE-END*/;
 
@@ -117,8 +117,8 @@ function InteractiveLogo({ lang, height }) {
         alt="SeriesPro360"
         style={{ height: height || 500, width: "auto", maxWidth: "90vw", objectFit: "contain", display: "block" }}
       />
-      <p style={{ position: "absolute", bottom: "24%", left: "2%", fontSize: 11, color: "#94A3B8", margin: 0, textAlign: "left", letterSpacing: "0.02em", zIndex: 2, pointerEvents: "none", whiteSpace: "nowrap" }}>
-        {lang === "fr" ? "🍂 Cliquez sur une feuille orange pour explorer une app" : "🍂 Click an orange leaf to explore an app"}
+      <p style={{ position: "absolute", bottom: "24%", left: "2%", fontSize: 12, color: "#3D4F6E", margin: 0, textAlign: "left", zIndex: 2, pointerEvents: "none", whiteSpace: "nowrap" }}>
+        {lang === "fr" ? "Cliquez sur une feuille orange pour explorer une app" : "Click an orange leaf to explore an app"}
       </p>
       {leaves.map((leaf) => (
         <div
@@ -151,7 +151,7 @@ function InteractiveLogo({ lang, height }) {
               pointerEvents: "none",
               whiteSpace: "normal",
             }}>
-              <div style={{ fontWeight: 700, fontSize: 13, marginBottom: 4, color: "#E8420A" }}>{leaf.label}</div>
+              <div style={{ fontWeight: 700, fontSize: 13, marginBottom: 4, color: "var(--sp-accent)" }}>{leaf.label}</div>
               <div style={{ fontSize: 12, lineHeight: 1.5, color: "#CBD5E1" }}>{leaf.desc}</div>
               <div style={{ fontSize: 11, marginTop: 6, color: "#94A3B8", fontWeight: 600 }}>
                 {lang === "fr" ? "Cliquer pour voir →" : "Click to view →"}
@@ -233,7 +233,7 @@ function Origin({ lang }) {
   return (
     <section style={{ background: "#FFFFFF", padding: "80px 0 40px" }}>
       <div style={{ maxWidth: 860, margin: "0 auto", padding: "0 32px", textAlign: "center" }}>
-        <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "#E8420A", marginBottom: 12 }}>
+        <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--sp-accent)", marginBottom: 12 }}>
           {t.eyebrow}
         </div>
         <h2 style={{ fontSize: "clamp(26px, 3.5vw, 40px)", fontWeight: 700, color: "#0F1C35", lineHeight: 1.1, margin: "0 0 24px", letterSpacing: "-0.02em" }}>
@@ -261,12 +261,12 @@ function AppGrid({ lang }) {
   const t = window.T[lang].suite;
   const slugMap = { "TrimPro360": "trimpro360", "CalcuPro360": "calcupro360", "MesurePro360": "mesurepro360", "PanelPro360": "panelpro360" };
   const logoMap = { "TrimPro360": "/logos/Logos TrimPro360/trimpro360-transparent.png", "CalcuPro360": "/logos/Logos CalculPro360/calcupro360-transparent.png", "MesurePro360": "/logos/Logo MeasurePro360/measurepro360-transparent.png" };
-  const accentByColor = { yellow: "#E8420A", blue: "#3B82F6", green: "#10B981", orange: "#E8420A" };
+  const accentByColor = { yellow: "#C43607", blue: "#2563EB", green: "#047857", orange: "#C43607" };
   return (
     <section id="suite" style={{ background: "#F8F7F4", padding: "80px 0" }}>
       <div style={{ maxWidth: 1200, margin: "0 auto", padding: "0 32px" }}>
         <div style={{ marginBottom: 48 }}>
-          <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "#E8420A", marginBottom: 12 }}>
+          <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--sp-accent)", marginBottom: 12 }}>
             {t.eyebrow}
           </div>
           <h2 style={{ fontSize: "clamp(28px, 3.8vw, 42px)", fontWeight: 700, color: "#0F1C35", lineHeight: 1.1, margin: "0 0 16px", letterSpacing: "-0.02em" }}>
@@ -278,7 +278,7 @@ function AppGrid({ lang }) {
         </div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 20 }}>
           {t.products.map((p) => {
-            const accent = accentByColor[p.color] || "#E8420A";
+            const accent = accentByColor[p.color] || "#C43607";
             const url = "/" + (slugMap[p.name] || p.name.toLowerCase().replace(/[^a-z0-9]/g, ""));
             const isLive = p.tag === "En prod" || p.tag === "En ligne" || p.tag === "Actif" || p.tag === "Live";
             return (
@@ -290,7 +290,7 @@ function AppGrid({ lang }) {
                   <div style={{ width: 56, height: 56, borderRadius: 12, background: "#FFFFFF", border: "1px solid rgba(27,42,74,0.08)", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden", padding: 4 }}>
                     {logoMap[p.name]
                       ? <img src={logoMap[p.name]} alt={p.name} style={{ width: 46, height: 46, objectFit: "contain" }} />
-                      : <span style={{ fontSize: 22 }}>{p.icon || "🔧"}</span>}
+                      : <span style={{ fontSize: 22 }}>{p.icon || ""}</span>}
                   </div>
                   <span style={{ fontSize: 10, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", padding: "3px 8px", borderRadius: 999, background: isLive ? "rgba(16,185,129,0.12)" : "rgba(59,130,246,0.12)", color: isLive ? "#047857" : "#1B2A4A", border: isLive ? "1px solid rgba(16,185,129,0.25)" : "1px solid rgba(59,130,246,0.2)" }}>
                     {p.tag}
@@ -731,7 +731,6 @@ function FeedbackModal({ lang, onClose }) {
         <button className="sp-login-close" onClick={onClose} aria-label="Close"><Icon name="x" size={16} /></button>
         {sent ? (
           <div style={{ textAlign: "center", padding: "40px 24px" }}>
-            <div style={{ fontSize: 40, marginBottom: 16 }}>🙏</div>
             <h2 style={{ fontSize: 20, fontWeight: 700, color: "#0F1C35", margin: "0 0 8px" }}>
               {fr ? "Merci pour votre retour !" : "Thanks for your feedback!"}
             </h2>
@@ -743,7 +742,6 @@ function FeedbackModal({ lang, onClose }) {
           <>
             <div className="sp-pm-header" style={{ borderBottom: "1px solid rgba(27,42,74,0.08)" }}>
               <div className="sp-pm-header-left">
-                <div style={{ fontSize: 24 }}>💬</div>
                 <div>
                   <h2 className="sp-pm-name">{fr ? "Donnez votre avis" : "Share your feedback"}</h2>
                   <div className="sp-pm-tagline">{fr ? "3 questions, 2 minutes — ça nous aide vraiment." : "3 questions, 2 minutes — it really helps."}</div>
@@ -835,7 +833,7 @@ function Footer({ lang, logoVariant, setActivePage, onFeedback }) {
             <div className="sp-footer-col-title">{t.company}</div>
             <ul>
               {t.company_links.map((l) => <li key={l}><a href="#!" onClick={(e) => handlePageClick(e, l)}>{l}</a></li>)}
-              <li><a href="#!" onClick={(e) => { e.preventDefault(); onFeedback && onFeedback(); }} style={{ color: "#E8420A", fontWeight: 600 }}>💬 {fr ? "Donner mon avis" : "Share feedback"}</a></li>
+              <li><a href="#!" onClick={(e) => { e.preventDefault(); onFeedback && onFeedback(); }} style={{ color: "var(--sp-accent)", fontWeight: 600 }}>{fr ? "Donner mon avis" : "Share feedback"}</a></li>
             </ul>
           </div>
           <div>
@@ -855,42 +853,13 @@ function Footer({ lang, logoVariant, setActivePage, onFeedback }) {
 // ──────────────────────────────────────────────────────────────────────────────
 // Section header helper
 // ──────────────────────────────────────────────────────────────────────────────
-function Testimonials({ lang }) {
-  const t = window.T[lang].testimonials;
-  const r1 = useReveal();
-  const r2 = useReveal({ threshold: 0.05 });
-  return (
-    <section className="sp-testimonials">
-      <div className="sp-container">
-        <div className="sp-reveal" ref={r1}>
-          <SectionHeader eyebrow={t.eyebrow} title={t.title} align="center" />
-        </div>
-        <div className="sp-testi-grid sp-reveal sp-reveal-stagger" ref={r2}>
-          {t.items.map((item) => (
-            <article key={item.name} className="sp-testi-card">
-              <div className="sp-testi-quote">&ldquo;{item.quote}&rdquo;</div>
-              <div className="sp-testi-author">
-                <div className="sp-testi-avatar">{item.initials}</div>
-                <div>
-                  <div className="sp-testi-name">{item.name}</div>
-                  <div className="sp-testi-role">{item.role}</div>
-                </div>
-              </div>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function WhySpecialized({ lang }) {
   const t = window.T[lang].why_specialized;
   return (
     <section style={{ background: "#F8F7F4", padding: "80px 0", borderTop: "1px solid rgba(27,42,74,0.08)" }}>
       <div style={{ maxWidth: 1100, margin: "0 auto", padding: "0 32px" }}>
         <div style={{ textAlign: "center", marginBottom: 56 }}>
-          <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "#E8420A", marginBottom: 12 }}>{t.eyebrow}</div>
+          <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--sp-accent)", marginBottom: 12 }}>{t.eyebrow}</div>
           <h2 style={{ fontSize: "clamp(26px, 3.5vw, 40px)", fontWeight: 700, color: "#0F1C35", lineHeight: 1.1, margin: "0 0 16px", letterSpacing: "-0.02em" }}>{t.title}</h2>
           <p style={{ fontSize: 16, color: "#3D4F6E", lineHeight: 1.65, maxWidth: 580, margin: "0 auto" }}>{t.subtitle}</p>
         </div>
@@ -906,7 +875,7 @@ function WhySpecialized({ lang }) {
           ))}
         </div>
         <div style={{ textAlign: "center", marginTop: 48 }}>
-          <a href="/trimpro360" style={{ display: "inline-flex", alignItems: "center", gap: 8, fontSize: 14, fontWeight: 700, color: "#E8420A", textDecoration: "none" }}>
+          <a href="/trimpro360" style={{ display: "inline-flex", alignItems: "center", gap: 8, fontSize: 14, fontWeight: 700, color: "var(--sp-accent)", textDecoration: "none" }}>
             {t.cta} <Icon name="arrow-right" size={14} />
           </a>
         </div>
@@ -918,7 +887,7 @@ function WhySpecialized({ lang }) {
 function SectionHeader({ eyebrow, title, subtitle, align = "left" }) {
   return (
     <header className={"sp-section-head sp-section-head-" + align}>
-      <div className="sp-eyebrow" style={{ color: "#E8420A" }}>{eyebrow}</div>
+      <div className="sp-eyebrow" style={{ color: "var(--sp-accent)" }}>{eyebrow}</div>
       <h2 className="sp-section-title" style={{ color: "#0F1C35" }}>{title}</h2>
       {subtitle && <p className="sp-section-sub" style={{ color: "#3D4F6E" }}>{subtitle}</p>}
     </header>
@@ -1006,7 +975,6 @@ function App() {
         <TrustStrip lang={t.lang} />
         <AppGrid lang={t.lang} />
         <WhySpecialized lang={t.lang} />
-        <Testimonials lang={t.lang} />
       </main>
       <Footer lang={t.lang} logoVariant={t.logoVariant} setActivePage={setActivePage} onFeedback={() => setFeedbackOpen(true)} />
 
@@ -1025,7 +993,7 @@ function App() {
         <TweakRadio label={t.lang === "fr" ? "Densité" : "Density"} value={t.density} options={["compact", "regular", "comfy"]} onChange={(v) => setTweak("density", v)} />
         <TweakColor label={t.lang === "fr" ? "Couleur d'accent" : "Accent"}
           value={t.accent}
-          options={["#E8420A", "#FF6B1A", "#EAB308", "#3B82F6", "#10B981"]}
+          options={["#C43607", "#FF6B1A", "#EAB308", "#3B82F6", "#10B981"]}
           onChange={(v) => setTweak("accent", v)} />
 
         <TweakSection label={t.lang === "fr" ? "Hero — Logo & Espacement" : "Hero — Logo & Spacing"} />

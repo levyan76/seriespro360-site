@@ -446,30 +446,6 @@ const T = {
         },
       ],
     },
-    testimonials: {
-      eyebrow: "Ce que disent nos utilisateurs",
-      title: "Des pros québécois qui ont arrêté d'improviser.",
-      items: [
-        {
-          quote: "Avant CalcuPro360, mes estimés prenaient 2 heures et j'avais toujours peur d'avoir oublié quelque chose. Maintenant c'est 15 minutes, devis PDF inclus, directement sur le chantier.",
-          name: "Marc Lefebvre",
-          role: "Entrepreneur général, Québec",
-          initials: "ML",
-        },
-        {
-          quote: "On a branché le chantier et l'atelier sur la même plateforme. Les erreurs de communication ont presque disparu. C'est exactement ce qu'il nous manquait.",
-          name: "Sophie Tremblay",
-          role: "Chargée de projet, Revêtement Exterior QC",
-          initials: "ST",
-        },
-        {
-          quote: "J'ai essayé plusieurs logiciels généraux — aucun ne comprenait le réel de mon métier. Avec SeriesPro360, l'outil parle ma langue dès le premier jour.",
-          name: "Daniel Roy",
-          role: "Couvreur entrepreneur, Montréal",
-          initials: "DR",
-        },
-      ],
-    },
     why_specialized: {
       eyebrow: "Pourquoi SeriesPro360 ?",
       title: "Un outil générique ne connaît pas ton métier.",
@@ -869,30 +845,6 @@ const T = {
         {
           q: "Do you accept cheque/wire payments for contractors?",
           a: "For the Team plan, yes — annual billing by Interac e-Transfer or cheque. For individual Pro, it's credit card via Lemon Squeezy.",
-        },
-      ],
-    },
-    testimonials: {
-      eyebrow: "What our users say",
-      title: "Quebec pros who stopped winging it.",
-      items: [
-        {
-          quote: "Before CalcuPro360, my estimates took 2 hours and I always worried I'd missed something. Now it's 15 minutes, PDF quote included.",
-          name: "Marc Lefebvre",
-          role: "General Contractor, Quebec City",
-          initials: "ML",
-        },
-        {
-          quote: "TrimPro360 completely eliminated order errors between the jobsite and the shop. We stopped reworking badly cut pieces.",
-          name: "Sophie Tremblay",
-          role: "Project Manager, Exterior Cladding QC",
-          initials: "ST",
-        },
-        {
-          quote: "I recommend it to all my subs. The tool is built for someone on a roof, not for an accountant.",
-          name: "Daniel Roy",
-          role: "Roofing Contractor, Montreal",
-          initials: "DR",
         },
       ],
     },
