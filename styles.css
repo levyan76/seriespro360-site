@@ -335,7 +335,7 @@ html {
   border: 1px solid transparent;
   background: transparent;
   color: var(--sp-text);
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.18s ease;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease, opacity 0.18s ease;
   white-space: nowrap;
   line-height: 1;
   letter-spacing: -0.01em;
@@ -1647,7 +1647,7 @@ html.sp-light .sp-unit-toggle button.is-on {
   font-weight: 600;
   border-radius: 8px;
   border: 1px solid transparent;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.18s ease;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease, opacity 0.18s ease;
   align-self: flex-start;
   line-height: 1;
   position: relative;
@@ -1884,7 +1884,7 @@ html.sp-light .sp-unit-toggle button.is-on {
   border-radius: 999px;
   font-size: 12.5px;
   color: var(--sp-text-2);
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.15s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
 }
 
 .sp-chip:hover {
@@ -3878,7 +3878,7 @@ html.sp-light .sp-login-tab.is-active {
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.15s;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s, transform 0.15s, opacity 0.15s;
 }
 .pp-lang-toggle button.active {
   background: rgba(15,28,53,0.1);
@@ -3895,7 +3895,7 @@ html.sp-light .sp-login-tab.is-active {
   text-decoration: none;
   font-size: 13px;
   font-weight: 500;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.15s;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s, transform 0.15s, opacity 0.15s;
 }
 .pp-back-btn:hover { background: rgba(15,28,53,0.1); color: #0F1C35; }
 .pp-cta-btn {
@@ -4412,7 +4412,7 @@ html.sp-light .sp-login-tab.is-active {
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.15s;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s, transform 0.15s, opacity 0.15s;
 }
 
 .pp-pricing-cta:hover {
@@ -5108,7 +5108,7 @@ html.sp-light .sp-login-tab.is-active {
   color: rgba(15, 28, 53, 0.55);
   cursor: pointer;
   border-radius: 17px;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.15s;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s, transform 0.15s, opacity 0.15s;
 }
 
 .tp-lang-toggle button.is-on {
@@ -5129,7 +5129,7 @@ html.sp-light .sp-login-tab.is-active {
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.15s;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s, transform 0.15s, opacity 0.15s;
   border: none;
 }
 
@@ -5319,7 +5319,7 @@ html.sp-light .sp-login-tab.is-active {
   border: 1px solid rgba(15, 28, 53, 0.08);
   border-radius: 16px;
   padding: 28px;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.2s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s, opacity 0.2s;
 }
 
 .tp-feature-card:hover {
@@ -5523,7 +5523,7 @@ html.sp-light .sp-login-tab.is-active {
   border: 1px solid rgba(15, 28, 53, 0.08);
   border-radius: 16px;
   overflow: hidden;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.2s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s, opacity 0.2s;
 }
 
 .tp-demo-card:hover {
@@ -5819,7 +5819,7 @@ html.sp-light .sp-login-tab.is-active {
   color: rgba(15, 28, 53, 0.55);
   cursor: pointer;
   border-radius: 999px;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.15s;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s, transform 0.15s, opacity 0.15s;
 }
 
 .cp-lang-toggle button.active {
@@ -5840,7 +5840,7 @@ html.sp-light .sp-login-tab.is-active {
   border: 1px solid transparent;
   cursor: pointer;
   text-decoration: none;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.15s;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s, transform 0.15s, opacity 0.15s;
 }
 
 .cp-btn-primary {
@@ -6022,7 +6022,7 @@ html.sp-light .sp-login-tab.is-active {
   border: 1px solid rgba(15, 28, 53, 0.08);
   border-radius: 14px;
   padding: 22px;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.2s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s, opacity 0.2s;
 }
 
 .cp-feature:hover {
@@ -6110,7 +6110,7 @@ html.sp-light .sp-login-tab.is-active {
   border: 1px solid rgba(15, 28, 53, 0.08);
   border-radius: 16px;
   overflow: hidden;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.2s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s, opacity 0.2s;
 }
 
 .cp-demo-card:hover {
@@ -6164,7 +6164,7 @@ html.sp-light .sp-login-tab.is-active {
   border-radius: 16px;
   padding: 24px;
   position: relative;
-  transition: background-color, border-color, color, box-shadow, transform, opacity 0.2s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s, opacity 0.2s;
 }
 
 .cp-pricing-card:hover {
@@ -6839,7 +6839,7 @@ html.sp-light .sp-login-tab.is-active {
   font-weight: 600;
 }
 .cp-prelaunch-cta {
-  color: var(--sp-accent, #E8420A);
+  color: #FF9A5C;
   font-weight: 600;
   text-decoration: underline;
 }
@@ -6874,4 +6874,21 @@ html.sp-light .sp-login-tab.is-active {
 :focus-visible {
   outline: 2px solid var(--sp-accent);
   outline-offset: 2px;
+}
+
+/* Boutons : libellé sur une ligne, plus compact sous 480px (Hallmark 49a) */
+.tp-btn,
+.cp-btn {
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+@media (max-width: 480px) {
+
+  .tp-btn,
+  .cp-btn {
+    padding-left: 12px;
+    padding-right: 12px;
+    font-size: 13px;
+  }
 }
