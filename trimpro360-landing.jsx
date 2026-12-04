@@ -864,7 +864,7 @@ function Footer({ lang }) {
   return React.createElement("footer", { className: "tp-footer" },
     React.createElement("div", { className: "tp-container tp-footer-inner" },
       React.createElement("a", { href: "/" }, t.back),
-      React.createElement("a", { href: "mailto:yan@seriespro360.com" }, "💬 ", t.feedback),
+      React.createElement("a", { href: "mailto:yan@seriespro360.com" }, t.feedback),
       React.createElement("span", null, t.copy)
     )
   );

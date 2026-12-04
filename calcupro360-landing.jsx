@@ -151,7 +151,7 @@ function StatsStrip({ lang }) {
     h("div", { className: "cp-container" },
       h("div", { className: "cp-stats-grid" },
         stats.map((s, i) => h("div", { key: i, className: "cp-stat" },
-          h("div", { className: "cp-stat-value", style: { color: "#E8420A" } }, s.value),
+          h("div", { className: "cp-stat-value", style: { color: "var(--sp-accent)" } }, s.value),
           h("div", { className: "cp-stat-label" }, s.label)
         ))
       )

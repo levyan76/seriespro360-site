@@ -18,6 +18,7 @@
     rel="stylesheet" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { overflow-x: clip; }
     body {
       font-family: 'Inter', system-ui, sans-serif;
       background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
@@ -84,15 +85,13 @@
     }
     .badge {
       display: inline-block;
-      background: #3B82F6;
+      background: #1D4ED8;
       color: white;
       font-weight: 600;
       font-size: 0.85rem;
-      letter-spacing: 0.08em;
       padding: 0.55rem 1.25rem;
       border-radius: 999px;
       margin-bottom: 2rem;
-      text-transform: uppercase;
     }
     .message {
       font-size: 1.05rem;
@@ -105,7 +104,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: #FF6B1A;
+      background: #C43607;
       color: white;
       padding: 0.85rem 1.75rem;
       border-radius: 10px;
@@ -114,12 +113,14 @@
       font-size: 1rem;
       transition: background 0.2s, transform 0.1s;
     }
-    .cta:hover { background: #E85A0E; transform: translateY(-1px); }
+    .cta:hover { background: #A82E05; transform: translateY(-1px); }
+    :focus-visible { outline: 2px solid #0F1C35; outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
     footer {
       padding: 1.5rem 2rem;
       text-align: center;
       font-size: 0.85rem;
-      color: #94A3B8;
+      color: #475569;
       border-top: 1px solid #e2e8f0;
     }
     @media (max-width: 640px) {
@@ -143,7 +144,7 @@
     <img src="/logos/measurepro360-transparent.png" alt="MesurePro360" class="product-logo" />
     <h1>MesurePro360</h1>
     <p class="tagline">Ton assistant de mesure et de croquis sur le terrain</p>
-    <div class="badge">🚧 En construction</div>
+    <div class="badge">En construction</div>
     <p class="message">
       Cette application est en cours de développement. Elle sera disponible prochainement.
       D'ici là, explorez les autres outils de la suite SeriesPro360.
