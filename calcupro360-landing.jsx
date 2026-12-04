@@ -101,13 +101,13 @@ function Nav({ lang, setLang, isScrolled }) {
 function Hero({ lang }) {
   const t = {
     fr: {
-      headline: "Estimer. Calculer. Livrer des devis prêts pour le client.",
-      subtitle: "Remplacez les feuilles Excel et les calculs à la main. 21 matériaux, assistant IA, devis PDF prêt-client en quelques clics.",
+      headline: "Pour ne rien oublier dans vos estimés.",
+      subtitle: "CalcuPro360 vous guide selon le type d'estimation, du béton à la toiture, pour que chaque matériau soit calculé et inclus au devis.",
       cta: "Accéder à l'app"
     },
     en: {
-      headline: "Estimate. Calculate. Deliver client-ready quotes.",
-      subtitle: "Replace Excel sheets and manual calculations. 21 materials, AI assistant, client-ready PDF quotes in a few clicks.",
+      headline: "So nothing gets left out of your estimates.",
+      subtitle: "CalcuPro360 guides you by estimate type, from concrete to roofing, so every material is calculated and included in the quote.",
       cta: "Access the app"
     }
   }[lang];
