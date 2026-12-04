@@ -143,14 +143,14 @@ function Hero({ lang }) {
       headline: "« C'est-tu 1/2 ou 1/8 qui est écrit ??? »",
       subtitle: "Si cette question vous est familière, vous savez ce que ça coûte. TrimPro360 remplace les croquis ambigus et les « j'ai jamais reçu ton email » par un flux clair, du client à la plieuse.",
       ctaPrimary: "Démarrer mon essai gratuit 14 jours",
-      ctaSecondary: "Voir une démo de 90 secondes"
+      ctaSecondary: "Voir l'app en action"
     },
     en: {
       eyebrow: "TRIMPRO360 — FOR METAL CLADDING BRAKE-PRESS SHOPS",
       headline: "\"Is that 1/2 or 1/8 written there???\"",
       subtitle: "If that question sounds familiar, you know what it costs. TrimPro360 replaces ambiguous sketches and \"I never got your email\" with a clean flow, from client to brake.",
       ctaPrimary: "Start my free 14-day trial",
-      ctaSecondary: "Watch a 90-second demo"
+      ctaSecondary: "Watch the app in action"
     }
   }[lang];
 
@@ -191,7 +191,7 @@ function Problem({ lang }) {
             { who: "Chargé de projet", says: "Je n'ai jamais reçu le email de ta commande..." },
             { who: "Installateur", says: "J'ai envoyé le email à 10h ce matin..." }
           ],
-          cost: "Résultat : 2 heures perdues, un client qui attend."
+          cost: "Résultat : souvent des heures perdues, un client qui attend."
         },
         {
           icon: "wrench",
@@ -199,7 +199,7 @@ function Problem({ lang }) {
           dialog: [
             { who: "Installateur", says: "Les moulures n'ont pas les bonnes dimensions." }
           ],
-          cost: "Résultat : un retour à l'atelier, une journée d'installation perdue."
+          cost: "Résultat : un retour à l'atelier, parfois une journée d'installation perdue."
         },
         {
           icon: "package",
@@ -222,7 +222,7 @@ function Problem({ lang }) {
             { who: "Project manager", says: "I never got the email of your order..." },
             { who: "Installer", says: "I sent the email at 10 this morning..." }
           ],
-          cost: "Result: 2 hours wasted, a client waiting."
+          cost: "Result: often hours wasted, a client waiting."
         },
         {
           icon: "wrench",
@@ -230,7 +230,7 @@ function Problem({ lang }) {
           dialog: [
             { who: "Installer", says: "These trims aren't the right dimensions." }
           ],
-          cost: "Result: a trip back to the shop, a lost installation day."
+          cost: "Result: a trip back to the shop, sometimes a lost installation day."
         },
         {
           icon: "package",
@@ -362,7 +362,7 @@ function Workflow({ lang }) {
       eyebrow: "GETTING STARTED",
       title: "How it works",
       steps: [
-        { num: "01", title: "Select a profile", desc: "Choose from the 50-profile catalog or draw in the vector Canvas." },
+        { num: "01", title: "Select a profile", desc: "Choose from the 56-profile catalog or draw in the vector Canvas." },
         { num: "02", title: "Enter dimensions", desc: "Material, gauge, color, quantity. All validated in real-time." },
         { num: "03", title: "Submit the order", desc: "Project manager is automatically notified. Real-time tracking until delivery." }
       ]
@@ -447,7 +447,7 @@ function OriginStory({ lang }) {
       paragraphs: [
         "Après 7 ans dans le revêtement extérieur — dessinateur, chargé de projet, programmeur/opérateur CNC et presse plieuse.",
         "J'ai vu mes employeurs perdre beaucoup de temps, de matériel et d'argent à cause de croquis mal interprétés. J'ai été le gars qui rappelait le client « en fait il manque une dimension ». J'ai aussi été le gars qui a fait des erreurs de dimension, de couleur, de calibre dans ses propres commandes.",
-        "Les solutions ERP existantes pour notre industrie demandent des frais d'implantation importants et plusieurs centaines de dollars par mois, et sont conçues par des gens qui n'ont jamais touché à une plieuse. J'ai décidé de bâtir l'outil que j'aurais voulu avoir."
+        "Les ERP que j'ai connus étaient lourds à implanter et coûteux pour une PME. J'ai décidé de bâtir l'outil que j'aurais voulu avoir."
       ],
       signature: "Yan Levasseur, fondateur de TrimPro360"
     },
@@ -457,7 +457,7 @@ function OriginStory({ lang }) {
       paragraphs: [
         "7 years in metal cladding — drafter, project manager, CNC and brake-press programmer/operator.",
         "I watched my employers lose time, material and money to misread sketches. I was the guy calling clients back to say \"actually, a dimension is missing.\" I was also the guy who made dimension, color and gauge mistakes on his own orders.",
-        "Existing ERP solutions for our industry require significant setup costs and several hundred dollars per month, and are built by people who've never touched a brake. I decided to build the tool I wished I'd had."
+        "The ERPs I knew were heavy to set up and expensive for a small business. I decided to build the tool I wished I'd had."
       ],
       signature: "Yan Levasseur, founder of TrimPro360"
     }
@@ -633,7 +633,7 @@ function Pricing({ lang }) {
           priceAnnual: 2990,
           desc: "All of TrimPro360's core to manage your orders end-to-end.",
           features: [
-            "Canvas, 50-profile catalog, wizard, full workflow",
+            "Canvas, 56-profile catalog, wizard, full workflow",
             "Offline mode (PWA) + mobile worker app",
             "Inventory with FIFO/FEFO lots",
             "Production: Kanban, calendar, milestones",
