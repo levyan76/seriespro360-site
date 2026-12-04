@@ -353,7 +353,7 @@ function Workflow({ lang }) {
       eyebrow: "PRISE EN MAIN",
       title: "Comment ça marche",
       steps: [
-        { num: "01", title: "Sélectionnez un profil", desc: "Choisissez dans le catalogue 50 profils ou dessinez dans le Canvas vectoriel." },
+        { num: "01", title: "Sélectionnez un profil", desc: "Choisissez dans le catalogue de 56 profils ou dessinez dans le Canvas vectoriel." },
         { num: "02", title: "Saisissez les dimensions", desc: "Matériau, calibre, couleur, quantité. Tout est validé en temps réel." },
         { num: "03", title: "Soumettez la commande", desc: "Le chargé de projet est notifié automatiquement. Suivi temps réel jusqu'à la livraison." }
       ]
@@ -445,7 +445,7 @@ function OriginStory({ lang }) {
       eyebrow: "POURQUOI CE PROJET",
       title: "Je l'ai créé parce que je l'ai vécu",
       paragraphs: [
-        "Après bientôt 10 ans dans le revêtement extérieur — dessinateur, chargé de projet, programmeur/opérateur CNC et presse plieuse.",
+        "Après 7 ans dans le revêtement extérieur — dessinateur, chargé de projet, programmeur/opérateur CNC et presse plieuse.",
         "J'ai vu mes employeurs perdre beaucoup de temps, de matériel et d'argent à cause de croquis mal interprétés. J'ai été le gars qui rappelait le client « en fait il manque une dimension ». J'ai aussi été le gars qui a fait des erreurs de dimension, de couleur, de calibre dans ses propres commandes.",
         "Les solutions ERP existantes pour notre industrie demandent des frais d'implantation importants et plusieurs centaines de dollars par mois, et sont conçues par des gens qui n'ont jamais touché à une plieuse. J'ai décidé de bâtir l'outil que j'aurais voulu avoir."
       ],
@@ -455,7 +455,7 @@ function OriginStory({ lang }) {
       eyebrow: "WHY THIS EXISTS",
       title: "I built this because I lived it",
       paragraphs: [
-        "Nearly 10 years in metal cladding — drafter, project manager, CNC and brake-press programmer/operator.",
+        "7 years in metal cladding — drafter, project manager, CNC and brake-press programmer/operator.",
         "I watched my employers lose time, material and money to misread sketches. I was the guy calling clients back to say \"actually, a dimension is missing.\" I was also the guy who made dimension, color and gauge mistakes on his own orders.",
         "Existing ERP solutions for our industry require significant setup costs and several hundred dollars per month, and are built by people who've never touched a brake. I decided to build the tool I wished I'd had."
       ],
@@ -492,12 +492,12 @@ function Pricing({ lang }) {
       billingMonthly: "Mensuel",
       billingAnnual: "Annuel",
       annualSavings: "Économisez 17 %",
-      foundersBadge: "🟢 9 places sur 10 disponibles",
+      foundersBadge: "🟢 10 places disponibles",
       recommendedBadge: "RECOMMANDÉ",
       pricePer: { monthly: "/ mois", annual: "/ an" },
       lifetimeNote: "à vie",
       annualSubtitle: "Soit l'équivalent de 10 mois sur 12",
-      ctaReassurance: "Aucun débit avant 14 jours · Annulez en 1 clic",
+      ctaReassurance: "Aucun débit avant 14 jours · Annulation simple",
       plans: [
         {
           key: "founder",
@@ -509,7 +509,7 @@ function Pricing({ lang }) {
           desc: "Programme limité. Vos retours influencent directement la roadmap.",
           features: [
             "Accès complet à toute l'application",
-            "Mises à jour à vie, y compris futures features Enterprise",
+            "Mises à jour à vie",
             "Jusqu'à 10 utilisateurs",
             "Accès direct à Yan (ligne dédiée)",
             "Aucune augmentation, jamais",
@@ -528,12 +528,12 @@ function Pricing({ lang }) {
           priceAnnual: 2990,
           desc: "Tout le core de TrimPro360 pour gérer vos commandes de bout en bout.",
           features: [
-            "Canvas, catalogue 50 profils, wizard, workflow complet",
+            "Canvas, catalogue 56 profils, wizard, workflow complet",
             "Mode hors-ligne (PWA) + mobile OUVRIER",
             "Inventaire avec lots FIFO/FEFO",
             "Production : Kanban, calendrier, milestones",
             "Jusqu'à 10 utilisateurs",
-            "Support par courriel (48 h)"
+            "Support par courriel"
           ],
           cta: "Démarrer mon essai 14 j",
           ctaHref: LEMON_CHECKOUT_URL,
@@ -553,7 +553,7 @@ function Pricing({ lang }) {
             "Rôle CONTREMAITRE externe (partage sous-traitants)",
             "Cycle count & audit inventaire avancé",
             "Jusqu'à 25 utilisateurs",
-            "Support prioritaire par courriel (24 h)"
+            "Support prioritaire par courriel"
           ],
           cta: "Démarrer mon essai 14 j",
           ctaHref: LEMON_CHECKOUT_URL,
@@ -563,18 +563,15 @@ function Pricing({ lang }) {
         {
           key: "enterprise",
           name: "Enterprise",
-          tagline: "Pour les multi-sites et intégrations",
+          tagline: "Pour les grandes entreprises",
           priceMonthly: null,
           priceAnnual: null,
           customPrice: "Sur soumission",
           desc: "Solution sur mesure pour grandes entreprises avec besoins spécifiques.",
           features: [
             "Tout du plan Pro",
-            "Multi-sites / multi-ateliers (roadmap Q4)",
-            "API publique + intégrations BuilderTrend, JobNimbus, ERP (roadmap)",
-            "SSO (SAML/OIDC) (roadmap)",
             "Utilisateurs illimités",
-            "SLA garanti + onboarding personnalisé",
+            "Onboarding personnalisé",
             "Support téléphonique direct"
           ],
           cta: "Nous contacter",
@@ -584,13 +581,13 @@ function Pricing({ lang }) {
       ],
       faqTitle: "Questions fréquentes",
       faq: [
-        { q: "Qu'est-ce que le plan Fondateur ?", a: "Un tarif préférentiel de 149 $/mois à vie, réservé aux 10 premières entreprises. Vous avez accès à l'application complète (équivalent du plan Enterprise) — le but est que vous testiez vraiment tout pour nous donner du feedback qui fait évoluer le produit. Ce tarif ne changera jamais, même quand le Standard augmente." },
+        { q: "Qu'est-ce que le plan Fondateur ?", a: "Un tarif préférentiel de 149 $/mois à vie, réservé aux 10 premières entreprises. Vous avez accès à l'application complète (toutes les fonctions du plan Pro) — le but est que vous testiez vraiment tout pour nous donner du feedback qui fait évoluer le produit. Ce tarif ne changera jamais, même quand le Standard augmente." },
         { q: "Pourquoi un plan Pro et un Standard ?", a: "Le Standard couvre tous les besoins essentiels d'un atelier (Canvas, wizard, workflow, inventaire de base, production). Le Pro ajoute les modules avancés qui font la différence pour une entreprise de revêtement intégrée : devis, gestion qualité, contremaîtres externes, plus d'utilisateurs. Si vous hésitez, le Pro est conçu spécifiquement pour les entrepreneurs intégrés (15-50 employés)." },
         { q: "Économies sur l'annuel ?", a: "Oui : 17 % d'économie sur tous les plans en payant à l'année, soit l'équivalent de 10 mois sur 12. Vous pouvez basculer entre mensuel et annuel à tout moment." },
-        { q: "Y a-t-il des frais d'implantation ?", a: "Non. Aucun frais d'implantation, ni de mise en route. Vous démarrez immédiatement sur les plans Fondateur, Standard et Pro. Pour Enterprise (multi-sites, intégrations ERP custom), un onboarding personnalisé est inclus dans le devis." },
-        { q: "Et si je dépasse la limite d'utilisateurs ?", a: "Vous serez prévenu avant d'atteindre la limite. Vous pouvez passer au plan supérieur en 1 clic, sans interruption de service. Pas de surprise sur la facture." },
-        { q: "Et si je veux partir ?", a: "Annulation en 1 clic, aucun contrat, aucune pénalité. Vos données sont exportables en CSV/PDF à tout moment — vous repartez avec." },
-        { q: "Que se passe-t-il si vous fermez TrimPro360 ?", a: "La stack technique est open-source (Supabase, Next.js). Vos données sont exportables. Un autre développeur peut reprendre vos données si jamais l'aventure s'arrête. C'est volontaire de notre part." }
+        { q: "Y a-t-il des frais d'implantation ?", a: "Non. Aucun frais d'implantation, ni de mise en route. Vous démarrez immédiatement sur les plans Fondateur, Standard et Pro. Pour Enterprise, un onboarding personnalisé est inclus dans le devis." },
+        { q: "Et si je dépasse la limite d'utilisateurs ?", a: "Vous serez prévenu avant d'atteindre la limite. Vous pouvez passer au plan supérieur, sans interruption de service. Pas de surprise sur la facture." },
+        { q: "Et si je veux partir ?", a: "Annulation simple, aucun contrat, aucune pénalité. Vos données sont exportables en CSV/PDF à tout moment — vous repartez avec." },
+        { q: "Que se passe-t-il si vous fermez TrimPro360 ?", a: "Vos données vous appartiennent et sont exportables en tout temps (CSV/PDF), même si TrimPro360 devait fermer." }
       ]
     },
     en: {
@@ -600,12 +597,12 @@ function Pricing({ lang }) {
       billingMonthly: "Monthly",
       billingAnnual: "Annual",
       annualSavings: "Save 17%",
-      foundersBadge: "🟢 9 of 10 spots available",
+      foundersBadge: "🟢 10 spots available",
       recommendedBadge: "RECOMMENDED",
       pricePer: { monthly: "/ month", annual: "/ year" },
       lifetimeNote: "for life",
       annualSubtitle: "Equivalent to 10 months out of 12",
-      ctaReassurance: "No charge for 14 days · Cancel in 1 click",
+      ctaReassurance: "No charge for 14 days · Easy cancellation",
       plans: [
         {
           key: "founder",
@@ -617,7 +614,7 @@ function Pricing({ lang }) {
           desc: "Limited program. Your feedback directly shapes the roadmap.",
           features: [
             "Full access to the entire application",
-            "Updates for life, including future Enterprise features",
+            "Updates for life",
             "Up to 10 users",
             "Direct line to Yan",
             "Price never increases, ever",
@@ -641,7 +638,7 @@ function Pricing({ lang }) {
             "Inventory with FIFO/FEFO lots",
             "Production: Kanban, calendar, milestones",
             "Up to 10 users",
-            "Email support (48 h)"
+            "Email support"
           ],
           cta: "Start my 14-day trial",
           ctaHref: LEMON_CHECKOUT_URL,
@@ -661,7 +658,7 @@ function Pricing({ lang }) {
             "External FOREMAN role (subcontractor sharing)",
             "Cycle count & advanced inventory audit",
             "Up to 25 users",
-            "Priority email support (24 h)"
+            "Priority email support"
           ],
           cta: "Start my 14-day trial",
           ctaHref: LEMON_CHECKOUT_URL,
@@ -671,18 +668,15 @@ function Pricing({ lang }) {
         {
           key: "enterprise",
           name: "Enterprise",
-          tagline: "For multi-site and integrations",
+          tagline: "For larger companies",
           priceMonthly: null,
           priceAnnual: null,
           customPrice: "Custom quote",
           desc: "Tailored solution for larger companies with specific needs.",
           features: [
             "Everything in Pro",
-            "Multi-site / multi-shop (roadmap Q4)",
-            "Public API + BuilderTrend, JobNimbus, ERP integrations (roadmap)",
-            "SSO (SAML/OIDC) (roadmap)",
             "Unlimited users",
-            "Guaranteed SLA + custom onboarding",
+            "Custom onboarding",
             "Direct phone support"
           ],
           cta: "Contact us",
@@ -692,13 +686,13 @@ function Pricing({ lang }) {
       ],
       faqTitle: "Frequently asked questions",
       faq: [
-        { q: "What is the Founder plan?", a: "A preferred rate of $149/month for life, reserved for the first 10 companies. You get access to the full application (equivalent to the Enterprise plan) — the point is for you to really test everything so we get the feedback that shapes the product. This rate will never change, even when Standard goes up." },
+        { q: "What is the Founder plan?", a: "A preferred rate of $149/month for life, reserved for the first 10 companies. You get access to the full application (all the features of the Pro plan) — the point is for you to really test everything so we get the feedback that shapes the product. This rate will never change, even when Standard goes up." },
         { q: "Why both a Pro and Standard plan?", a: "Standard covers all essential needs of a shop (Canvas, wizard, workflow, base inventory, production). Pro adds the advanced modules that make a difference for an integrated cladding company: quotes, quality management, external foremen, more users. If you're an integrated contractor (15-50 employees), Pro is designed for you." },
         { q: "Annual savings?", a: "Yes: 17% off all plans when paying yearly, equivalent to 10 months out of 12. You can switch between monthly and annual anytime." },
-        { q: "Are there setup fees?", a: "No. No setup or onboarding fees. You start immediately on Founder, Standard and Pro. For Enterprise (multi-site, custom ERP integrations), personalized onboarding is included in the quote." },
+        { q: "Are there setup fees?", a: "No. No setup or onboarding fees. You start immediately on Founder, Standard and Pro. For Enterprise, personalized onboarding is included in the quote." },
         { q: "What if I exceed the user limit?", a: "You'll be notified before reaching the limit. You can upgrade to the next plan in one click, no service interruption, no surprise on the bill." },
-        { q: "What if I want to leave?", a: "One-click cancellation, no contract, no penalty. Your data is exportable as CSV/PDF anytime — you leave with everything." },
-        { q: "What if you shut down TrimPro360?", a: "The tech stack is open-source (Supabase, Next.js). Your data is exportable. Another developer can pick up your data if the venture ever ends. This is intentional on our part." }
+        { q: "What if I want to leave?", a: "Easy cancellation, no contract, no penalty. Your data is exportable as CSV/PDF anytime — you leave with everything." },
+        { q: "What if you shut down TrimPro360?", a: "Your data belongs to you and is exportable anytime (CSV/PDF), even if TrimPro360 were to shut down." }
       ]
     }
   }[lang];
@@ -787,18 +781,18 @@ function RiskReversal({ lang }) {
       eyebrow: "ESSAYEZ SANS PEUR",
       title: "Pourquoi vous pouvez essayer sans peur",
       items: [
-        { icon: "check", text: "14 jours gratuits — aucun débit avant. Carte requise au checkout pour confirmer votre essai, annulez en 1 clic avant la fin." },
+        { icon: "check", text: "14 jours gratuits — aucun débit avant. Carte requise au checkout pour confirmer votre essai, annulez avant la fin." },
         { icon: "file", text: "Vos données exportables en CSV/PDF en tout temps — vous repartez avec." },
-        { icon: "rotate-ccw", text: "Annulation en 1 clic, pas de contrat, pas de pénalité." }
+        { icon: "rotate-ccw", text: "Annulation simple, pas de contrat, pas de pénalité." }
       ]
     },
     en: {
       eyebrow: "TRY WITHOUT FEAR",
       title: "Why you can try without fear",
       items: [
-        { icon: "check", text: "14 days free — no charge until then. Card required at checkout to start your trial, cancel in 1 click before it ends." },
+        { icon: "check", text: "14 days free — no charge until then. Card required at checkout to start your trial, cancel before it ends." },
         { icon: "file", text: "Your data is exportable as CSV/PDF anytime — you leave with it." },
-        { icon: "rotate-ccw", text: "One-click cancel, no contract, no penalty." }
+        { icon: "rotate-ccw", text: "Easy cancellation, no contract, no penalty." }
       ]
     }
   }[lang];
@@ -828,13 +822,13 @@ function CTASection({ lang }) {
   const t = {
     fr: {
       title: "Prêt à ne plus jamais entendre « C'est-tu 1/2 ou 1/8 ? »",
-      subtitle: "14 jours gratuits, aucun débit avant la fin de l'essai. Annulez en 1 clic à tout moment. Si on n'est pas la bonne solution pour votre atelier, on vous le dira en premier.",
+      subtitle: "14 jours gratuits, aucun débit avant la fin de l'essai. Annulation simple à tout moment. Si on n'est pas la bonne solution pour votre atelier, on vous le dira en premier.",
       ctaPrimary: "Démarrer mon essai gratuit",
       ctaSecondary: "Demander une démo avec Yan"
     },
     en: {
       title: "Ready to never hear \"Is that 1/2 or 1/8?\" again?",
-      subtitle: "14 days free, no charge until the trial ends. Cancel in 1 click anytime. If we're not the right fit for your shop, we'll tell you first.",
+      subtitle: "14 days free, no charge until the trial ends. Cancel anytime, no penalty. If we're not the right fit for your shop, we'll tell you first.",
       ctaPrimary: "Start my free trial",
       ctaSecondary: "Request a demo with Yan"
     }
