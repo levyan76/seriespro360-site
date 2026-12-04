@@ -20,7 +20,7 @@ const T = {
       meta_1: "14 jours d'essai gratuit à l'abonnement",
       meta_2: "Annulable avant le premier débit",
       meta_3: "Installable mobile/desktop",
-      mock_title: "Dalle de garage — 24'×22'×4\"",
+      mock_title: "Dalle de garage : 24'×22'×4\"",
       mock_volume: "Volume net",
       mock_with_waste: "Avec pertes 10%",
       mock_total: "Total avec taxes",
@@ -419,7 +419,7 @@ const T = {
     why_specialized: {
       eyebrow: "Pourquoi SeriesPro360 ?",
       title: "Un outil générique ne connaît pas votre métier.",
-      subtitle: "Chaque app de la suite est conçue pour un métier précis de la construction québécoise — pas pour tout le monde en général.",
+      subtitle: "Chaque app de la suite est conçue pour un métier précis de la construction québécoise, pas pour tout le monde en général.",
       points: [
         { icon: "cpu", title: "Conçu pour votre métier", desc: "TrimPro360 connaît les profilés métalliques. CalcuPro360 intègre les codes CNB, CCQ, RBQ pour vous aider à estimer, à valider avec les documents officiels." },
         { icon: "zap", title: "Aucun frais d'implantation", desc: "Pas de frais de mise en route, pas de consultant à engager. Juste l'outil." },
@@ -479,7 +479,7 @@ const T = {
       meta_1: "14-day free trial at signup",
       meta_2: "Cancel before the first charge",
       meta_3: "Installable on mobile/desktop",
-      mock_title: "Garage slab — 24'×22'×4\"",
+      mock_title: "Garage slab: 24'×22'×4\"",
       mock_volume: "Net volume",
       mock_with_waste: "With 10% waste",
       mock_total: "Total with taxes",
@@ -791,7 +791,7 @@ const T = {
     why_specialized: {
       eyebrow: "Why SeriesPro360?",
       title: "A generic tool doesn't know your trade.",
-      subtitle: "Each app in the suite is built for a specific construction trade in Quebec — not for everyone in general.",
+      subtitle: "Each app in the suite is built for a specific construction trade in Quebec, not for everyone in general.",
       points: [
         { icon: "cpu", title: "Built for your trade", desc: "TrimPro360 knows metal cladding profiles. CalcuPro360 includes NBC, CCQ, RBQ codes to help you estimate, to be checked against official documents." },
         { icon: "zap", title: "No implementation fees", desc: "No setup costs, no consultant to hire. Just the tool." },

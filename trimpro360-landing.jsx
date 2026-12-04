@@ -397,18 +397,18 @@ function DemoVideos({ lang }) {
       eyebrow: "Démos",
       title: "Voir l'app en action",
       videos: [
-        { id: "YdTywKqRv1c", title: "Canvas vectoriel — dessiner un profilé en quelques clics", desc: "Dessinez n'importe quel profilé avec replis, validez et commandez en moins de 2 minutes." },
-        { id: "H7DHtr0_K5A", title: "Import Excel — transférer votre inventaire", desc: "Importez votre stock existant. L'app apprend de vos corrections pour les prochains imports." },
-        { id: "dkfscdElgQw", title: "Module Commandes — du client à l'atelier", desc: "Workflow complet : brouillon → soumise → approvée → production → livrée." }
+        { id: "YdTywKqRv1c", title: "Canvas vectoriel : dessiner un profilé en quelques clics", desc: "Dessinez n'importe quel profilé avec replis, validez et commandez en moins de 2 minutes." },
+        { id: "H7DHtr0_K5A", title: "Import Excel : transférer votre inventaire", desc: "Importez votre stock existant. L'app apprend de vos corrections pour les prochains imports." },
+        { id: "dkfscdElgQw", title: "Module Commandes : du client à l'atelier", desc: "Workflow complet : brouillon → soumise → approvée → production → livrée." }
       ]
     },
     en: {
       eyebrow: "Demos",
       title: "See the app in action",
       videos: [
-        { id: "YdTywKqRv1c", title: "Vector Canvas — draw a profile in a few clicks", desc: "Draw any profile with bends, validate and order in under 2 minutes." },
-        { id: "H7DHtr0_K5A", title: "Excel Import — migrate your inventory", desc: "Import your existing stock. The app learns from your corrections for next time." },
-        { id: "dkfscdElgQw", title: "Orders Module — from client to shop", desc: "Complete workflow: draft → submitted → approved → production → delivered." }
+        { id: "YdTywKqRv1c", title: "Vector Canvas: draw a profile in a few clicks", desc: "Draw any profile with bends, validate and order in under 2 minutes." },
+        { id: "H7DHtr0_K5A", title: "Excel Import: migrate your inventory", desc: "Import your existing stock. The app learns from your corrections for next time." },
+        { id: "dkfscdElgQw", title: "Orders Module: from client to shop", desc: "Complete workflow: draft → submitted → approved → production → delivered." }
       ]
     }
   }[lang];
