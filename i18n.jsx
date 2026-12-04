@@ -17,8 +17,8 @@ const T = {
       subtitle: "SeriesPro360 développe des applications spécialisées pour les entrepreneurs et techniciens de la construction au Québec. Chaque outil est réfléchi en fonction de votre métier.",
       cta_primary: "Voir les applications",
       cta_secondary: "",
-      meta_1: "Gratuit pour commencer",
-      meta_2: "Aucune carte de crédit",
+      meta_1: "14 jours d'essai gratuit à l'abonnement",
+      meta_2: "Annulable avant le premier débit",
       meta_3: "Installable mobile/desktop",
       mock_title: "Dalle de garage — 24'×22'×4\"",
       mock_volume: "Volume net",
@@ -43,7 +43,7 @@ const T = {
       cta: "Voir TrimPro360",
     },
     trust: {
-      heading: "Adopté par des pros qui n'ont pas le temps pour les surprises de chantier",
+      heading: "Pour les pros qui n'ont pas le temps pour les surprises de chantier",
       logos: [
         { icon: "hard-hat", label: "Entrepreneurs généraux" },
         { icon: "wrench", label: "Ateliers de tôle" },
@@ -51,12 +51,6 @@ const T = {
         { icon: "home", label: "Couvreurs & bardagistes" },
         { icon: "hammer", label: "Charpentiers-menuisiers" },
         { icon: "briefcase", label: "Entrepreneurs spécialisés" },
-      ],
-      stats: [
-        { value: "< 2 min", label: "De la soumission à la production" },
-        { value: "2 apps", label: "Applications métier intelligentes" },
-        { value: "14 jours", label: "Version d’essai gratuite, sans carte" },
-        { value: "100 %", label: "Conforme CNB · CCQ · TPS+TVQ" },
       ],
     },
     suite: {
@@ -81,7 +75,7 @@ const T = {
               { icon: "zap", title: "Workflow commandes complet", desc: "De BROUILLON à LIVRÉ en passant par APPROUVÉE et EN PRODUCTION. Notifications automatiques, historique horodaté, validation serveur stricte.", detail: ["Statuts : BROUILLON → SOUMISE → EN ATTENTE DE PRIX → APPROUVÉE → EN PRODUCTION → COMPLÉTÉE → LIVRÉE", "Validation serveur stricte : matériau, calibre, couleur, quantité et dimensions obligatoires", "Notifications automatiques au chargé de projet lors d'une soumission", "Rappel automatique si la commande n'est pas traitée dans le délai configuré", "Historique complet des actions avec horodatage", "PDF de confirmation généré automatiquement", "Applicable à tous les rôles sans exception"] },
               { icon: "users", title: "Multi-rôles", desc: "Client, installateur, chargé de projet, bureau, production, administration — chaque rôle voit exactement ce dont il a besoin.", detail: ["Client : commande, suivi, historique de ses propres dossiers", "Installateur : commandes terrain, catalogue, calendrier et suivi chantier", "Chargé de projet : validation, coordination, tableau de bord et rapports", "Bureau : contrôle qualité des dossiers, approbation avant production", "Production : gestion des activités, Kanban, jalons et ressources", "Administration : gestion complète des utilisateurs, permissions et configuration"] },
               { icon: "file", title: "Gestion de projets", desc: "Regroupez les commandes par chantier. Vue d'avancement globale, coordination des équipes, dossier structuré par client.", detail: ["Création de projets pour regrouper les commandes d'un même chantier", "Attribution des responsabilités et coordination entre les intervenants", "Suivi de l'avancement global du projet en temps réel", "Centralisation de toutes les informations du chantier en un seul dossier", "Liaison directe entre projets, commandes et activités de production"] },
-              { icon: "globe", title: "Bilingue FR / EN", desc: "Bascule instantanée. Interface complète en français et anglais, comme toute la suite SeriesPro360.", detail: ["Bascule instantanée sans rechargement de la page", "Tous les menus, formulaires, PDF et notifications disponibles en FR et EN", "Conformité à la Loi 96 pour les documents en français", "Même expérience utilisateur dans les deux langues"] },
+              { icon: "globe", title: "Bilingue FR / EN", desc: "Bascule instantanée. Interface complète en français et anglais, comme toute la suite SeriesPro360.", detail: ["Bascule instantanée sans rechargement de la page", "Tous les menus, formulaires, PDF et notifications disponibles en FR et EN", "Documents générés en français", "Même expérience utilisateur dans les deux langues"] },
             ],
             steps: [
               "Sélectionne un profil dans le catalogue ou dessine-le dans le Canvas",
@@ -154,20 +148,8 @@ const T = {
               { icon: "file", title: "Gestion de production", desc: "Tableau Kanban, calendrier, jalons, ressources et équipements. Connexion directe commandes → atelier → livraison." },
               { icon: "tag", title: "Inventaire intelligent", desc: "Gestion des stocks de matières premières. Alertes, réservation, suivi des mouvements, intégration directe avec la production." },
               { icon: "star", title: "App mobile terrain", desc: "Accès catalogue, commandes et calendrier depuis le chantier. Conçue pour les installateurs, ouvriers et contremaîtres." },
-              { icon: "globe", title: "Bilingue natif FR / EN", desc: "Bascule instantanée sur toute la plateforme. Devis et communications conformes à la Loi 96." },
+              { icon: "globe", title: "Bilingue natif FR / EN", desc: "Bascule instantanée sur toute la plateforme. Devis et communications en français." },
             ],
-            comparison: {
-              title: "TrimPro360 vs les alternatives",
-              rows: [
-                { feature: "Dessin de profilés", trimpro: "Canvas vectoriel intégré", other: "AutoCAD (licence séparée)" },
-                { feature: "Gestion de production", trimpro: "Incluse — Kanban, jalons, ressources", other: "ERP séparé (Paradigm, JobBOSS…)" },
-                { feature: "Commandes client", trimpro: "Portail client intégré", other: "Email / téléphone / Excel" },
-                { feature: "Démarrage", trimpro: "Quelques minutes", other: "Semaines de formation" },
-                { feature: "Coût d'entrée", trimpro: "Gratuit pour les clients", other: "Paradigm : 7 950$ d'implantation" },
-                { feature: "Abonnement mensuel", trimpro: "Plan entreprise abordable", other: "Paradigm : 495$/mois minimum" },
-              ],
-              note: "* Données Paradigm ERP issues de leur grille tarifaire publique.",
-            },
             demoVideos: [
               {
                 id: "YdTywKqRv1c",
@@ -202,12 +184,12 @@ const T = {
           },
         },
         {
-          tag: "En prod",
+          tag: "Bientôt",
           name: "CalcuPro360",
           tagline: "Calcul, estimation, devis PDF",
           desc: "Bibliothèque de matériaux en expansion, calculatrice pi-po, assistant IA, devis prêt-client en 90 sec.",
           color: "orange",
-          cta: "Accéder à l'app",
+          cta: "Rejoindre la liste d'attente",
           url: "https://calcupro360.seriespro360.com",
           modal: {
             headline: "Estimer. Calculer. Livrer en 90 secondes.",
@@ -218,7 +200,7 @@ const T = {
               { icon: "file", title: "Devis PDF en 1 clic", desc: "Logo, coordonnées client, lignes détaillées, TPS+TVQ, conditions — prêt à envoyer." },
               { icon: "wifi-off", title: "Hors-ligne natif (PWA)", desc: "Fonctionne sans réseau au sous-sol ou en région éloignée." },
               { icon: "calculator", title: "Calculatrice pi-po intégrée", desc: "Conversion pi-po ↔ métrique instantanée. Zéro erreur." },
-              { icon: "globe", title: "Bilingue FR / EN", desc: "Devis en français comme l'exige la Loi 96." },
+              { icon: "globe", title: "Bilingue FR / EN", desc: "Devis en français." },
             ],
             steps: [
               "Crée un projet (nom chantier, client, adresse)",
@@ -328,7 +310,7 @@ const T = {
         },
         {
           title: "Bilingue FR / EN natif",
-          desc: "Bascule instantanée dans chaque app. Les contenus légaux (devis, conditions, factures) restent en français comme l'exige la Loi 96.",
+          desc: "Bascule instantanée dans chaque app. Les contenus légaux (devis, conditions, factures) restent en français.",
         },
         {
           title: "Données locales par défaut",
@@ -460,7 +442,7 @@ const T = {
     },
     cta_band: {
       title: "Votre métier mérite un outil fait pour lui.",
-      subtitle: "Essaie TrimPro360 ou CalcuPro360 gratuitement. Aucune carte, aucune formation requise.",
+      subtitle: "Essaie TrimPro360 gratuitement pendant 14 jours à l'abonnement. CalcuPro360 arrive bientôt.",
       primary: "Explorer les applications",
       secondary: "Voir TrimPro360 →",
     },
@@ -477,14 +459,14 @@ const T = {
       made_in: "Conçu au Québec ⚜",
     },
     pages: {
-      "À propos": "SeriesPro360 est une entreprise québécoise dédiée à la création d'outils numériques robustes et précis pour l'industrie de la construction. Notre mission est de numériser les processus d'estimation et de gestion de chantier tout en respectant strictement les normes locales (CNB, CCQ, RBQ).\n\nNotre logo représente ce que nous construisons ensemble : un arbre enraciné dans le développement, la construction et les résultats concrets. Chaque feuille orange est une nouvelle application disponible sur la plateforme — une nouvelle capacité ajoutée à vos mains.",
+      "À propos": "SeriesPro360 est une entreprise québécoise dédiée à la création d'outils numériques robustes et précis pour l'industrie de la construction. Notre mission est de numériser les processus d'estimation et de gestion de chantier en tenant compte du contexte québécois (CNB, CCQ, RBQ).\n\nNotre logo représente ce que nous construisons ensemble : un arbre enraciné dans le développement, la construction et les résultats concrets. Chaque feuille orange est une nouvelle application disponible sur la plateforme — une nouvelle capacité ajoutée à vos mains.",
       "Blogue chantier": "Le blogue de SeriesPro360 sera bientôt disponible. Nous y partagerons des astuces d'estimation, des mises à jour sur les normes québécoises et des études de cas de nos utilisateurs sur le terrain.",
       "Carrières": "Nous sommes toujours à la recherche de talents passionnés par la construction et la technologie. Bien que nous n'ayons pas de postes ouverts pour le moment, n'hésitez pas à nous contacter.",
-      "Contact": "Besoin d'aide ou envie de discuter ?\n\nÉcrivez-nous à : support@seriespro360.com\nTéléphone : 1-800-555-3600\nAdresse : Québec, QC, Canada.",
+      "Contact": "Besoin d'aide ou envie de discuter ?\n\nÉcrivez-nous à : support@seriespro360.com\nTéléphone : 819-461-7276\nAdresse : Québec, QC, Canada.",
       "Conditions d'utilisation": "En utilisant SeriesPro360, vous acceptez de vous conformer à nos règles. Nos outils sont fournis « tels quels » pour vous aider dans vos estimations, mais la validation finale des calculs et la conformité au code demeurent la responsabilité du professionnel (entrepreneur, architecte ou ingénieur) responsable du projet.",
-      "Politique de confidentialité": "Vos données vous appartiennent. SeriesPro360 stocke vos estimations et données clients localement dans votre navigateur par défaut. Si vous optez pour la synchronisation Cloud, nous utilisons un cryptage de bout en bout et ne revendons jamais vos informations à des tiers.",
-      "Accessibilité": "Nous nous engageons à rendre SeriesPro360 accessible à tous. Nos applications respectent les standards WCAG 2.1 AA, offrent un mode sombre natif pour réduire la fatigue visuelle, et supportent la navigation au clavier et par lecteur d'écran.",
-      "Statut": "Tous les systèmes sont opérationnels.\n\n• CalcuPro360 : En ligne (100% uptime)\n• MesurePro360 : En développement\n• PanelPro360 : En développement\n• ThermoPro : En développement"
+      "Politique de confidentialité": "Vos données vous appartiennent. SeriesPro360 stocke vos estimations et données clients localement dans votre navigateur par défaut. Nous ne revendons jamais vos informations à des tiers.",
+      "Accessibilité": "Nous nous engageons à rendre SeriesPro360 accessible à tous. Nous travaillons à améliorer l'accessibilité de nos applications (navigation au clavier, mode sombre). Si vous rencontrez un obstacle, écrivez-nous.",
+      "Statut": "• TrimPro360 : En ligne\n• CalcuPro360 : Liste d'attente\n• MesurePro360 : En développement\n• PanelPro360 : En développement"
     },
   },
 
@@ -506,8 +488,8 @@ const T = {
       subtitle: "SeriesPro360 builds specialized apps for Quebec construction contractors and technicians. Each tool is built around your trade.",
       cta_primary: "See the apps",
       cta_secondary: "",
-      meta_1: "Free to start",
-      meta_2: "No credit card",
+      meta_1: "14-day free trial at signup",
+      meta_2: "Cancel before the first charge",
       meta_3: "Installable on mobile/desktop",
       mock_title: "Garage slab — 24'×22'×4\"",
       mock_volume: "Net volume",
@@ -532,7 +514,7 @@ const T = {
       cta: "See TrimPro360",
     },
     trust: {
-      heading: "Used by pros who have no time for jobsite surprises",
+      heading: "Built for pros who have no time for jobsite surprises",
       logos: [
         { icon: "hard-hat", label: "General contractors" },
         { icon: "wrench", label: "Sheet metal shops" },
@@ -540,12 +522,6 @@ const T = {
         { icon: "home", label: "Roofers & cladders" },
         { icon: "hammer", label: "Carpenters & framers" },
         { icon: "briefcase", label: "Specialty contractors" },
-      ],
-      stats: [
-        { value: "< 2 min", label: "From submission to production" },
-        { value: "2 apps", label: "Intelligent trade-specific apps" },
-        { value: "14 days", label: "Free trial, no credit card required" },
-        { value: "100 %", label: "NBC · CCQ · GST+QST compliant" },
       ],
     },
     suite: {
@@ -587,29 +563,17 @@ const T = {
               { icon: "file", title: "Production management", desc: "Kanban board, calendar, milestones, resources and equipment. Direct link orders → shop floor → delivery." },
               { icon: "tag", title: "Smart inventory", desc: "Raw material stock management. Alerts, reservations, movement tracking, direct integration with production." },
               { icon: "star", title: "Mobile field app", desc: "Catalog, orders and calendar access from the jobsite. Built for installers, workers and site supervisors." },
-              { icon: "globe", title: "Native FR / EN bilingual", desc: "Instant switch across the entire platform. Documents and communications compliant with Bill 96." },
+              { icon: "globe", title: "Native FR / EN bilingual", desc: "Instant switch across the entire platform. Documents and communications in French." },
             ],
-            comparison: {
-              title: "TrimPro360 vs the alternatives",
-              rows: [
-                { feature: "Profile drawing", trimpro: "Built-in vector Canvas", other: "AutoCAD (separate licence)" },
-                { feature: "Production management", trimpro: "Included — Kanban, milestones, resources", other: "Separate ERP (Paradigm, JobBOSS…)" },
-                { feature: "Client orders", trimpro: "Integrated client portal", other: "Email / phone / Excel" },
-                { feature: "Onboarding", trimpro: "Up and running in minutes", other: "Weeks of training" },
-                { feature: "Entry cost", trimpro: "Free for clients", other: "Paradigm: $7,950 implementation fee" },
-                { feature: "Monthly subscription", trimpro: "Affordable enterprise plan", other: "Paradigm: $495/month minimum" },
-              ],
-              note: "* Paradigm ERP data based on their public pricing.",
-            },
           },
         },
         {
-          tag: "In Prod",
+          tag: "Soon",
           name: "CalcuPro360",
           tagline: "Calc, estimating, PDF quotes",
           desc: "Expanding materials library, ft-in calculator, AI assistant, client-ready quote in 90 sec.",
           color: "orange",
-          cta: "Open app",
+          cta: "Join the waitlist",
           url: "https://calcupro360.seriespro360.com",
           modal: {
             headline: "Estimate. Calculate. Deliver in 90 seconds.",
@@ -620,7 +584,7 @@ const T = {
               { icon: "file", title: "PDF quote in 1 click", desc: "Logo, client info, itemized lines, GST+QST, terms — ready to send." },
               { icon: "wifi-off", title: "Native offline (PWA)", desc: "Works without network in basements or remote areas." },
               { icon: "calculator", title: "Built-in ft-in calculator", desc: "Instant ft-in ↔ metric conversion. Zero errors." },
-              { icon: "globe", title: "Native FR / EN bilingual", desc: "Quotes in French as required by Bill 96." },
+              { icon: "globe", title: "Native FR / EN bilingual", desc: "Quotes in French." },
             ],
             steps: [
               "Create a project (site name, client, address)",
@@ -730,7 +694,7 @@ const T = {
         },
         {
           title: "Native FR / EN bilingual",
-          desc: "Instant switch inside every app. Legal content (quotes, terms, invoices) stays in French as Bill 96 requires.",
+          desc: "Instant switch inside every app. Legal content (quotes, terms, invoices) stays in French.",
         },
         {
           title: "Local-first data",
@@ -862,7 +826,7 @@ const T = {
     },
     cta_band: {
       title: "Your trade deserves a tool built for it.",
-      subtitle: "Try TrimPro360 or CalcuPro360 for free. No card, no training required.",
+      subtitle: "Try TrimPro360 free for 14 days at signup. CalcuPro360 is coming soon.",
       primary: "Explore the apps",
       secondary: "See TrimPro360 →",
     },
@@ -882,11 +846,11 @@ const T = {
       "About": "SeriesPro360 is a Quebec-based company dedicated to building robust and precise digital tools for the construction industry. Our mission is to digitize estimating and jobsite management while strictly adhering to local codes (NBC, CCQ, RBQ).",
       "Jobsite blog": "The SeriesPro360 blog is coming soon. We'll be sharing estimating tips, updates on Quebec codes, and case studies from our field users.",
       "Careers": "We are always looking for talent passionate about construction and technology. While we don't have open positions right now, feel free to reach out.",
-      "Contact": "Need help or want to chat?\n\nEmail us at: support@seriespro360.com\nPhone: 1-800-555-3600\nAddress: Quebec City, QC, Canada.",
+      "Contact": "Need help or want to chat?\n\nEmail us at: support@seriespro360.com\nPhone: 819-461-7276\nAddress: Quebec City, QC, Canada.",
       "Terms of service": "By using SeriesPro360, you agree to our rules. Our tools are provided 'as is' to assist you in estimating, but final validation of calculations and code compliance remains the responsibility of the professional (contractor, architect or engineer) signing off on the project.",
-      "Privacy policy": "Your data is yours. SeriesPro360 stores your estimates and client data locally in your browser by default. If you opt for Cloud sync, we use end-to-end encryption and never sell your information to third parties.",
-      "Accessibility": "We are committed to making SeriesPro360 accessible to everyone. Our apps meet WCAG 2.1 AA standards, offer a native dark mode to reduce eye strain, and support full keyboard and screen reader navigation.",
-      "Status": "All systems operational.\n\n• CalcuPro360: Online (100% uptime)\n• MesurePro360: In development\n• PanelPro360: In development\n• ThermoPro: In development"
+      "Privacy policy": "Your data is yours. SeriesPro360 stores your estimates and client data locally in your browser by default. We never sell your information to third parties.",
+      "Accessibility": "We are committed to making SeriesPro360 accessible to everyone. We are working to improve the accessibility of our apps (keyboard navigation, dark mode). If you run into a barrier, write to us.",
+      "Status": "• TrimPro360: Online\n• CalcuPro360: Waitlist\n• MesurePro360: In development\n• PanelPro360: In development"
     },
   },
 };

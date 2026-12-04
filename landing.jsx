@@ -46,9 +46,6 @@ function Nav({ lang, setLang, logoVariant, openMobile, setOpenMobile, openLogin,
         <a href="#top" className="sp-nav-brand" style={{ width: 0, overflow: "hidden" }} aria-hidden="true" />
         <nav className="sp-nav-links">
           <a href="#suite">{t.products}</a>
-          <a href="#demo">{t.demo}</a>
-          <a href="#pricing">{t.pricing}</a>
-          <a href="#faq">{t.faq}</a>
         </nav>
         <div className="sp-nav-actions">
           <div className="sp-lang-toggle" role="tablist" aria-label="Language">
@@ -72,9 +69,6 @@ function Nav({ lang, setLang, logoVariant, openMobile, setOpenMobile, openLogin,
       {openMobile && (
         <div className="sp-nav-mobile">
           <a href="#suite" onClick={() => setOpenMobile(false)}>{t.products}</a>
-          <a href="#demo" onClick={() => setOpenMobile(false)}>{t.demo}</a>
-          <a href="#pricing" onClick={() => setOpenMobile(false)}>{t.pricing}</a>
-          <a href="#faq" onClick={() => setOpenMobile(false)}>{t.faq}</a>
           <button
             className="sp-btn sp-btn-ghost-sm"
             onClick={() => { setOpenMobile(false); openLogin(); }}
@@ -202,15 +196,6 @@ function TrustStrip({ lang }) {
   return (
     <section className="sp-trust">
       <div className="sp-container sp-reveal" ref={r}>
-        {/* STATS MASQUÉES — retirer style display:none pour réactiver */}
-        <div className="sp-trust-stats" style={{ display: "none" }}>
-          {t.stats.map((s) => (
-            <div key={s.value} className="sp-trust-stat">
-              <div className="sp-trust-stat-value">{s.value}</div>
-              <div className="sp-trust-stat-label">{s.label}</div>
-            </div>
-          ))}
-        </div>
         <div className="sp-trust-heading">{t.heading}</div>
         <div className="sp-trust-row sp-reveal-stagger">
           {t.logos.map((item) => (
