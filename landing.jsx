@@ -463,7 +463,7 @@ function ProductModal({ product, lang, onClose }) {
                     <form className="sp-pm-notify-form" onSubmit={handleNotify}>
                       <input
                         type="email"
-                        placeholder={fr ? "ton@courriel.com" : "your@email.com"}
+                        placeholder={fr ? "votre@courriel.com" : "your@email.com"}
                         required
                         value={notifyEmail}
                         onChange={e => setNotifyEmail(e.target.value)}
@@ -1269,7 +1269,7 @@ function LoginModal({ open, onClose, lang, user, setUser, initialTab }) {
             </form>
 
             <p className="sp-login-note">
-              {fr ? "En continuant, tu acceptes nos " : "By continuing, you agree to our "}
+              {fr ? "En continuant, vous acceptez nos " : "By continuing, you agree to our "}
               <a href="#!">{fr ? "Conditions d'utilisation" : "Terms of use"}</a>
               {" & "}
               <a href="#!">{fr ? "Politique de confidentialité" : "Privacy policy"}</a>.

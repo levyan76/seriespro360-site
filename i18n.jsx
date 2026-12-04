@@ -214,7 +214,7 @@ const T = {
         {
           tag: "Bientôt",
           name: "MesurePro360",
-          tagline: "Ton assistant de mesure et de croquis sur le terrain",
+          tagline: "Votre assistant de mesure et de croquis sur le terrain",
           desc: "En développement : assistant de mesure et de croquis pour le terrain.",
           color: "blue",
           cta: "Être notifié",
@@ -418,19 +418,19 @@ const T = {
     },
     why_specialized: {
       eyebrow: "Pourquoi SeriesPro360 ?",
-      title: "Un outil générique ne connaît pas ton métier.",
+      title: "Un outil générique ne connaît pas votre métier.",
       subtitle: "Chaque app de la suite est conçue pour un métier précis de la construction québécoise — pas pour tout le monde en général.",
       points: [
-        { icon: "cpu", title: "Conçu pour ton métier", desc: "TrimPro360 connaît les profilés métalliques. CalcuPro360 intègre les codes CNB, CCQ, RBQ pour t'aider à estimer, à valider avec les documents officiels." },
+        { icon: "cpu", title: "Conçu pour votre métier", desc: "TrimPro360 connaît les profilés métalliques. CalcuPro360 intègre les codes CNB, CCQ, RBQ pour vous aider à estimer, à valider avec les documents officiels." },
         { icon: "zap", title: "Aucun frais d'implantation", desc: "Pas de frais de mise en route, pas de consultant à engager. Juste l'outil." },
         { icon: "globe", title: "Terrain et bureau connectés", desc: "Chargé de projet, atelier, client — tout le monde travaille sur la même information, en temps réel." },
-        { icon: "shield", title: "Une suite qui grandit avec toi", desc: "TrimPro360 est en ligne, d'autres outils sont en développement." },
+        { icon: "shield", title: "Une suite qui grandit avec vous", desc: "TrimPro360 est en ligne, d'autres outils sont en développement." },
       ],
       cta: "Découvrir TrimPro360",
     },
     cta_band: {
       title: "Votre métier mérite un outil fait pour lui.",
-      subtitle: "Essaie TrimPro360 gratuitement pendant 14 jours à l'abonnement. CalcuPro360 arrive bientôt.",
+      subtitle: "Essayez TrimPro360 gratuitement pendant 14 jours à l'abonnement. CalcuPro360 arrive bientôt.",
       primary: "Explorer les applications",
       secondary: "Voir TrimPro360 →",
     },
