@@ -139,14 +139,14 @@ function Nav({ lang, setLang, isScrolled }) {
 function Hero({ lang }) {
   const t = {
     fr: {
-      eyebrow: "TRIMPRO360 — POUR LES ATELIERS DE PLIAGE EN REVÊTEMENT EXTÉRIEUR",
+      eyebrow: "TrimPro360, pour les ateliers de pliage en revêtement extérieur",
       headline: "« C'est-tu 1/2 ou 1/8 qui est écrit ??? »",
       subtitle: "Si cette question vous est familière, vous savez ce que ça coûte. TrimPro360 remplace les croquis ambigus et les « j'ai jamais reçu ton email » par un flux clair, du client à la plieuse.",
       ctaPrimary: "Démarrer mon essai gratuit 14 jours",
       ctaSecondary: "Voir l'app en action"
     },
     en: {
-      eyebrow: "TRIMPRO360 — FOR METAL CLADDING BRAKE-PRESS SHOPS",
+      eyebrow: "TrimPro360, for metal cladding brake-press shops",
       headline: "\"Is that 1/2 or 1/8 written there???\"",
       subtitle: "If that question sounds familiar, you know what it costs. TrimPro360 replaces ambiguous sketches and \"I never got your email\" with a clean flow, from client to brake.",
       ctaPrimary: "Start my free 14-day trial",
@@ -181,7 +181,7 @@ function Hero({ lang }) {
 function Problem({ lang }) {
   const t = {
     fr: {
-      eyebrow: "LE PROBLÈME",
+      eyebrow: "Le problème",
       title: "Vous reconnaissez ces scènes ?",
       scenes: [
         {
@@ -212,7 +212,7 @@ function Problem({ lang }) {
       ]
     },
     en: {
-      eyebrow: "THE PROBLEM",
+      eyebrow: "The problem",
       title: "Recognize any of these?",
       scenes: [
         {
@@ -277,7 +277,7 @@ function Problem({ lang }) {
 function Features({ lang }) {
   const t = {
     fr: {
-      eyebrow: "LA SOLUTION",
+      eyebrow: "La solution",
       title: "Voici comment TrimPro360 règle chaque problème",
       labelProblem: "Au lieu de",
       labelSolution: "Avec TrimPro360",
@@ -291,7 +291,7 @@ function Features({ lang }) {
       ]
     },
     en: {
-      eyebrow: "THE SOLUTION",
+      eyebrow: "The solution",
       title: "Here's how TrimPro360 fixes each problem",
       labelProblem: "Instead of",
       labelSolution: "With TrimPro360",
@@ -350,7 +350,7 @@ function Features({ lang }) {
 function Workflow({ lang }) {
   const t = {
     fr: {
-      eyebrow: "PRISE EN MAIN",
+      eyebrow: "Prise en main",
       title: "Comment ça marche",
       steps: [
         { num: "01", title: "Sélectionnez un profil", desc: "Choisissez dans le catalogue de 56 profils ou dessinez dans le Canvas vectoriel." },
@@ -359,7 +359,7 @@ function Workflow({ lang }) {
       ]
     },
     en: {
-      eyebrow: "GETTING STARTED",
+      eyebrow: "Getting started",
       title: "How it works",
       steps: [
         { num: "01", title: "Select a profile", desc: "Choose from the 56-profile catalog or draw in the vector Canvas." },
@@ -394,7 +394,7 @@ function Workflow({ lang }) {
 function DemoVideos({ lang }) {
   const t = {
     fr: {
-      eyebrow: "DÉMOS",
+      eyebrow: "Démos",
       title: "Voir l'app en action",
       videos: [
         { id: "YdTywKqRv1c", title: "Canvas vectoriel — dessiner un profilé en quelques clics", desc: "Dessinez n'importe quel profilé avec replis, validez et commandez en moins de 2 minutes." },
@@ -403,7 +403,7 @@ function DemoVideos({ lang }) {
       ]
     },
     en: {
-      eyebrow: "DEMOS",
+      eyebrow: "Demos",
       title: "See the app in action",
       videos: [
         { id: "YdTywKqRv1c", title: "Vector Canvas — draw a profile in a few clicks", desc: "Draw any profile with bends, validate and order in under 2 minutes." },
@@ -442,7 +442,7 @@ function DemoVideos({ lang }) {
 function OriginStory({ lang }) {
   const t = {
     fr: {
-      eyebrow: "POURQUOI CE PROJET",
+      eyebrow: "Pourquoi ce projet",
       title: "Je l'ai créé parce que je l'ai vécu",
       paragraphs: [
         "Après 7 ans dans le revêtement extérieur — dessinateur, chargé de projet, programmeur/opérateur CNC et presse plieuse.",
@@ -452,7 +452,7 @@ function OriginStory({ lang }) {
       signature: "Yan Levasseur, fondateur de TrimPro360"
     },
     en: {
-      eyebrow: "WHY THIS EXISTS",
+      eyebrow: "Why this exists",
       title: "I built this because I lived it",
       paragraphs: [
         "7 years in metal cladding — drafter, project manager, CNC and brake-press programmer/operator.",
@@ -486,7 +486,7 @@ function Pricing({ lang }) {
 
   const t = {
     fr: {
-      eyebrow: "TARIFS",
+      eyebrow: "Tarifs",
       title: "Simple. Transparent. Sans surprise.",
       subtitle: "Quatre options claires. Choisissez celle qui correspond à votre atelier ou votre entreprise.",
       billingMonthly: "Mensuel",
@@ -591,7 +591,7 @@ function Pricing({ lang }) {
       ]
     },
     en: {
-      eyebrow: "PRICING",
+      eyebrow: "Pricing",
       title: "Simple. Transparent. No surprises.",
       subtitle: "Four clear options. Choose what fits your shop or company.",
       billingMonthly: "Monthly",
@@ -778,7 +778,7 @@ function Pricing({ lang }) {
 function RiskReversal({ lang }) {
   const t = {
     fr: {
-      eyebrow: "ESSAYEZ SANS PEUR",
+      eyebrow: "Essayez sans peur",
       title: "Pourquoi vous pouvez essayer sans peur",
       items: [
         { icon: "check", text: "14 jours gratuits — aucun débit avant. Carte requise au checkout pour confirmer votre essai, annulez avant la fin." },
@@ -787,7 +787,7 @@ function RiskReversal({ lang }) {
       ]
     },
     en: {
-      eyebrow: "TRY WITHOUT FEAR",
+      eyebrow: "Try without fear",
       title: "Why you can try without fear",
       items: [
         { icon: "check", text: "14 days free — no charge until then. Card required at checkout to start your trial, cancel before it ends." },

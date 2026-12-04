@@ -160,7 +160,7 @@ function StatsStrip({ lang }) {
 function Features({ lang }) {
   const t = {
     fr: {
-      eyebrow: "FONCTIONNALITÉS",
+      eyebrow: "Fonctionnalités",
       title: "Calculez comme un pro, sans être ingénieur.",
       items: [
         { icon: "package", title: "21 matériaux complets", desc: "Béton, bois, isolation, revêtement, toiture, excavation — avec prix QC mis à jour." },
@@ -172,7 +172,7 @@ function Features({ lang }) {
       ]
     },
     en: {
-      eyebrow: "FEATURES",
+      eyebrow: "Features",
       title: "Calculate like a pro, without being an engineer.",
       items: [
         { icon: "package", title: "21 complete materials", desc: "Concrete, wood, insulation, siding, roofing, excavation — with updated QC prices." },
@@ -206,7 +206,7 @@ function Features({ lang }) {
 function Workflow({ lang }) {
   const t = {
     fr: {
-      eyebrow: "PRISE EN MAIN",
+      eyebrow: "Prise en main",
       title: "Comment ça marche",
       steps: [
         { num: "01", title: "Créez un projet", desc: "Nom du chantier, client, adresse. Tout est sauvegardé automatiquement." },
@@ -216,7 +216,7 @@ function Workflow({ lang }) {
       ]
     },
     en: {
-      eyebrow: "GETTING STARTED",
+      eyebrow: "Getting started",
       title: "How it works",
       steps: [
         { num: "01", title: "Create a project", desc: "Site name, client, address. Everything auto-saved." },
@@ -250,7 +250,7 @@ function Workflow({ lang }) {
 function DemoVideos({ lang }) {
   const t = {
     fr: {
-      eyebrow: "DÉMOS",
+      eyebrow: "Démos",
       title: "Voir l'app en action",
       videos: [
         { id: "dQw4w9WgXcQ", title: "Créer un devis en 90 secondes", desc: "Projet → matériau → dimensions → PDF. Tout le workflow." },
@@ -259,7 +259,7 @@ function DemoVideos({ lang }) {
       ]
     },
     en: {
-      eyebrow: "DEMOS",
+      eyebrow: "Demos",
       title: "See the app in action",
       videos: [
         { id: "dQw4w9WgXcQ", title: "Create a quote in 90 seconds", desc: "Project → material → dimensions → PDF. Full workflow." },
@@ -292,7 +292,7 @@ function DemoVideos({ lang }) {
 function Pricing({ lang }) {
   const t = {
     fr: {
-      eyebrow: "TARIFS",
+      eyebrow: "Tarifs",
       title: "Simple. Transparent. Sans surprise.",
       subtitle: "Essai gratuit de 14 jours. Puis 24,99$ CAD/mois pour les pros.",
       plans: [
@@ -307,7 +307,7 @@ function Pricing({ lang }) {
       ]
     },
     en: {
-      eyebrow: "PRICING",
+      eyebrow: "Pricing",
       title: "Simple. Transparent. No surprises.",
       subtitle: "Free trial for 14 days. Then $24.99 CAD/month for pros.",
       plans: [

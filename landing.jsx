@@ -218,7 +218,7 @@ function Origin({ lang }) {
   return (
     <section style={{ background: "#FFFFFF", padding: "80px 0 40px" }}>
       <div style={{ maxWidth: 860, margin: "0 auto", padding: "0 32px", textAlign: "center" }}>
-        <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--sp-accent)", marginBottom: 12 }}>
+        <div style={{ fontSize: 13, fontWeight: 600, letterSpacing: "0.01em", color: "var(--sp-accent)", marginBottom: 12 }}>
           {t.eyebrow}
         </div>
         <h2 style={{ fontSize: "clamp(26px, 3.5vw, 40px)", fontWeight: 700, color: "#0F1C35", lineHeight: 1.1, margin: "0 0 24px", letterSpacing: "-0.02em" }}>
@@ -251,7 +251,7 @@ function AppGrid({ lang }) {
     <section id="suite" style={{ background: "#F8F7F4", padding: "80px 0" }}>
       <div style={{ maxWidth: 1200, margin: "0 auto", padding: "0 32px" }}>
         <div style={{ marginBottom: 48 }}>
-          <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--sp-accent)", marginBottom: 12 }}>
+          <div style={{ fontSize: 13, fontWeight: 600, letterSpacing: "0.01em", color: "var(--sp-accent)", marginBottom: 12 }}>
             {t.eyebrow}
           </div>
           <h2 style={{ fontSize: "clamp(28px, 3.8vw, 42px)", fontWeight: 700, color: "#0F1C35", lineHeight: 1.1, margin: "0 0 16px", letterSpacing: "-0.02em" }}>
@@ -844,7 +844,7 @@ function WhySpecialized({ lang }) {
     <section style={{ background: "#F8F7F4", padding: "80px 0", borderTop: "1px solid rgba(27,42,74,0.08)" }}>
       <div style={{ maxWidth: 1100, margin: "0 auto", padding: "0 32px" }}>
         <div style={{ textAlign: "center", marginBottom: 56 }}>
-          <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--sp-accent)", marginBottom: 12 }}>{t.eyebrow}</div>
+          <div style={{ fontSize: 13, fontWeight: 600, letterSpacing: "0.01em", color: "var(--sp-accent)", marginBottom: 12 }}>{t.eyebrow}</div>
           <h2 style={{ fontSize: "clamp(26px, 3.5vw, 40px)", fontWeight: 700, color: "#0F1C35", lineHeight: 1.1, margin: "0 0 16px", letterSpacing: "-0.02em" }}>{t.title}</h2>
           <p style={{ fontSize: 16, color: "#3D4F6E", lineHeight: 1.65, maxWidth: 580, margin: "0 auto" }}>{t.subtitle}</p>
         </div>
