@@ -2,6 +2,18 @@
   "buildCommand": "npm run build",
   "outputDirectory": ".",
   "installCommand": "npm install",
+  "redirects": [
+    {
+      "source": "/presentation",
+      "destination": "/calcupro360",
+      "permanent": false
+    },
+    {
+      "source": "/presentation.html",
+      "destination": "/calcupro360",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/construction",
