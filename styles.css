@@ -5950,7 +5950,7 @@ html.sp-light .sp-login-tab.is-active {
 
 .cp-stats-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
@@ -6327,6 +6327,10 @@ html.sp-light .sp-login-tab.is-active {
 
   .cp-stats-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cp-stat:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 
   .cp-features-grid {

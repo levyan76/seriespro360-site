@@ -82,7 +82,6 @@ function Nav({ lang, setLang, isScrolled }) {
       h("nav", { className: "cp-nav-links" },
         h("a", { href: "#features" }, t.produits),
         SHOW_PRICING && h("a", { href: "#pricing" }, t.tarifs),
-        h("a", { href: "#demo" }, t.demo),
         h("a", { href: "#faq" }, t.faq)
       ),
       h("div", { className: "cp-nav-actions" },
@@ -102,12 +101,12 @@ function Nav({ lang, setLang, isScrolled }) {
 function Hero({ lang }) {
   const t = {
     fr: {
-      headline: "Estimer. Calculer. Livrer en 90 secondes.",
+      headline: "Estimer. Calculer. Livrer des devis prêts pour le client.",
       subtitle: "Remplacez les feuilles Excel et les calculs à la main. 21 matériaux, assistant IA, devis PDF prêt-client en quelques clics.",
       cta: "Accéder à l'app"
     },
     en: {
-      headline: "Estimate. Calculate. Deliver in 90 seconds.",
+      headline: "Estimate. Calculate. Deliver client-ready quotes.",
       subtitle: "Replace Excel sheets and manual calculations. 21 materials, AI assistant, client-ready PDF quotes in a few clicks.",
       cta: "Access the app"
     }
@@ -135,15 +134,13 @@ function StatsStrip({ lang }) {
   const stats = {
     fr: [
       { value: "21", label: "Matériaux complets" },
-      { value: "90s", label: "Devis PDF généré" },
-      { value: "∞", label: "Calculs pi-po ↔ métrique" },
-      { value: "14j", label: "Essai gratuit" }
+      { value: "FR / EN", label: "Devis bilingues" },
+      { value: "14j", label: "Essai gratuit à l'abonnement" }
     ],
     en: [
       { value: "21", label: "Full materials" },
-      { value: "90s", label: "PDF quote ready" },
-      { value: "∞", label: "Ft-mtr conversions" },
-      { value: "14d", label: "Free trial" }
+      { value: "FR / EN", label: "Bilingual quotes" },
+      { value: "14d", label: "Free trial at signup" }
     ]
   }[lang];
 
@@ -167,11 +164,11 @@ function Features({ lang }) {
       title: "Calculez comme un pro, sans être ingénieur.",
       items: [
         { icon: "package", title: "21 matériaux complets", desc: "Béton, bois, isolation, revêtement, toiture, excavation — avec prix QC mis à jour." },
-        { icon: "cpu", title: "Assistant IA Gemini 2.5", desc: "Questions sur codes CNB, CCQ, RBQ. Réponses sourcées, pas d'inventions." },
-        { icon: "file", title: "Devis PDF en 1 clic", desc: "Logo, coordonnées client, lignes détaillées, TPS+TVQ, conditions — prêt à envoyer." },
+        { icon: "cpu", title: "Assistant IA Gemini 2.5", desc: "Questions sur codes CNB, CCQ, RBQ. Réponses à valider avec les documents officiels." },
+        { icon: "file", title: "Devis PDF prêt-client", desc: "Logo, coordonnées client, lignes détaillées, TPS+TVQ, conditions — prêt à envoyer." },
         { icon: "wifiOff", title: "Hors-ligne natif (PWA)", desc: "Fonctionne sans réseau au sous-sol ou en région éloignée." },
-        { icon: "calculator", title: "Calculatrice pi-po intégrée", desc: "Conversion pi-po ↔ métrique instantanée. Zéro erreur." },
-        { icon: "globe", title: "Bilingue FR / EN", desc: "Devis en français comme l'exige la Loi 96." }
+        { icon: "calculator", title: "Calculatrice pi-po intégrée", desc: "Conversion pi-po ↔ métrique instantanée." },
+        { icon: "globe", title: "Bilingue FR / EN", desc: "Devis bilingue FR / EN." }
       ]
     },
     en: {
@@ -179,11 +176,11 @@ function Features({ lang }) {
       title: "Calculate like a pro, without being an engineer.",
       items: [
         { icon: "package", title: "21 complete materials", desc: "Concrete, wood, insulation, siding, roofing, excavation — with updated QC prices." },
-        { icon: "cpu", title: "AI Assistant Gemini 2.5", desc: "Ask about NBC, CCQ, RBQ codes. Sourced answers, no hallucinations." },
-        { icon: "file", title: "PDF quote in 1 click", desc: "Logo, client details, detailed lines, GST+QST, terms — ready to send." },
+        { icon: "cpu", title: "AI Assistant Gemini 2.5", desc: "Ask about NBC, CCQ, RBQ codes. Answers to be checked against official documents." },
+        { icon: "file", title: "Client-ready PDF quote", desc: "Logo, client details, detailed lines, GST+QST, terms — ready to send." },
         { icon: "wifiOff", title: "Offline native (PWA)", desc: "Works without network in basements or remote areas." },
-        { icon: "calculator", title: "Built-in ft-in calculator", desc: "Instant ft-in ↔ metric conversion. Zero error." },
-        { icon: "globe", title: "Bilingual FR / EN", desc: "Quotes in French as required by Quebec's Law 96." }
+        { icon: "calculator", title: "Built-in ft-in calculator", desc: "Instant ft-in ↔ metric conversion." },
+        { icon: "globe", title: "Bilingual FR / EN", desc: "Bilingual FR / EN quotes." }
       ]
     }
   }[lang];
@@ -304,9 +301,9 @@ function Pricing({ lang }) {
       ],
       faqTitle: "Questions fréquentes",
       faq: [
-        { q: "Que comprend l'essai gratuit ?", a: "14 jours d'accès complet avec estimés illimités, tous les matériaux et la génération PDF. Parfait pour tester toutes les fonctionnalités sans engagement." },
+        { q: "Que comprend l'essai gratuit ?", a: "14 jours d'essai gratuit à l'abonnement, annulable avant le premier débit. Accès complet pour tester toutes les fonctionnalités." },
         { q: "Dois-je installer l'application ?", a: "Non. CalcuPro360 fonctionne dans votre navigateur. Installez-le comme PWA pour le mode hors-ligne." },
-        { q: "Puis-je annuler mon abonnement ?", a: "Oui, à tout moment. Vous gardez l'accès jusqu'à la fin de la période payée." }
+        { q: "Puis-je annuler mon abonnement ?", a: "Oui, à tout moment, sans pénalité." }
       ]
     },
     en: {
@@ -319,9 +316,9 @@ function Pricing({ lang }) {
       ],
       faqTitle: "Frequently asked questions",
       faq: [
-        { q: "What's included in the free trial?", a: "14 days of full access with unlimited estimates, all materials and PDF generation. Perfect for testing all features without commitment." },
+        { q: "What's included in the free trial?", a: "14-day free trial at signup, cancel before the first charge. Full access to test every feature." },
         { q: "Do I need to install the app?", a: "No. CalcuPro360 works in your browser. Install as PWA for offline mode." },
-        { q: "Can I cancel my subscription?", a: "Yes, anytime. You keep access until the end of the paid period." }
+        { q: "Can I cancel my subscription?", a: "Yes, anytime, no penalty." }
       ]
     }
   }[lang];
@@ -364,8 +361,8 @@ function Pricing({ lang }) {
 // ── Footer
 function Footer({ lang }) {
   const t = {
-    fr: { copy: "© 2025 CalcuPro360 — Série Pro 360. Tous droits réservés." },
-    en: { copy: "© 2025 CalcuPro360 — Series Pro 360. All rights reserved." }
+    fr: { copy: "© 2026 SeriesPro360. Tous droits réservés." },
+    en: { copy: "© 2026 SeriesPro360. All rights reserved." }
   }[lang];
   return h("footer", { className: "cp-footer" },
     h("div", { className: "cp-container cp-footer-inner" },
